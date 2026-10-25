@@ -1,3 +1,13 @@
+## Français
+
+Framework open source pour orchestrer des workflows multi-agents à l’aide de Beams, Prisms, Lenses et Signals. Exemple : composer plusieurs agents spécialisés dans un workflow et observer leurs résultats.
+
+## English
+
+An open-source framework for orchestrating multi-agent workflows using Beams, Prisms, Lenses, and Signals. Example: combine specialized agents in a workflow and inspect their outputs.
+
+---
+
 # Lux
 
 <!-- [![Build Status](https://github.com/spectrallabs/lux/workflows/CI/badge.svg)](https://github.com/spectrallabs/lux/actions) -->
